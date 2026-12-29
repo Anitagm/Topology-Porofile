@@ -1,15 +1,18 @@
 # Anita — Network Lab Portfolio
 
-An interactive, GNS3-inspired professional profile for Anita Ganji Moghadam.
+A GNS3-inspired interactive portfolio for Anita Ganji Moghadam, introduced through a cinematic network visual and scroll transition into the lab.
 
 ## Run locally
-Open `index.html` in a modern browser. No build step, package installation, or external CDN is required.
+Open `index.html` in a modern browser. No build step or package installation is required.
 
 ## Explore
-- Select a topology node to inspect experience, projects, and tools.
-- Drag nodes to rearrange the canvas.
-- Use + / − to zoom and Reset View to restore the layout.
-- Links and packet animations are illustrative UI elements, not a live network connection.
+- Scroll through the opening sequence or select **Enter the Network Lab**.
+- Select nodes to inspect experience, automation workflows, projects and education.
+- Drag nodes, zoom, and reset the topology.
+- Packet effects and links are illustrative UI, not a live network connection.
 
 ## Stack
-Vanilla HTML, CSS, and JavaScript. Responsive layout with no external dependencies.
+Vanilla HTML, CSS and JavaScript. Responsive layout with no framework.
+
+## Portrait
+The portrait image is not included yet because the source photo is not present in the current working files. The initials mark remains until the owner supplies the image.
